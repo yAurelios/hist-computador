@@ -1,0 +1,71 @@
+:root{
+    --corprim: #676EAD;
+    --corsec: #ffffff;
+}
+.sumario{
+    margin-top: 1%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 65%;
+    height: auto;
+    /* border: solid red 2px; */
+    /* margin-bottom: 4rem; */
+}
+
+.sumarioInit{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    /* border: solid red 2px */
+}
+
+.sumarioItens{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    height: 80%;
+    /* border: solid red 2px; */
+    display: flex;
+}
+.primgeracao{
+    width: 25%;
+    /* border: solid red 2px; */
+    text-align: center;
+}
+a{
+    text-decoration: none;
+    color: var(--corprim);
+}
+.secgeracao{
+    width: 25%;
+    /* border: solid red 2px; */
+    text-align: center;
+}
+.tergeracao{
+    width: 25%;
+    /* border: solid red 2px; */
+    text-align: center;
+}
+.quageracao{
+    width: 25%;
+    /* border: solid red 2px; */
+    text-align: center;
+}
+.sumarioInit h1{
+    color: var(--corprim);
+}
+
+.sumarioItens h3:hover{
+    transition: 0.4s ease;
+    transform: scale(1.1);
+}
+
+.sumarioItens p:hover{
+    transition: 0.4s ease;
+    transform: scale(1.1);
+}
+
+p{
+    text-decoration: solid var(--corprim);
+}

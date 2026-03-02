@@ -1,0 +1,69 @@
+:root{
+    --corprim: #676EAD;
+    --corsec: #ffffff;
+}
+.profiles{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    justify-content: space-evenly;
+    border: solid red 1px;
+}
+.profilecards{
+    width: 30%;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    border: solid red 1px;
+}
+.profilephoto{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.profilephoto img{
+    border: solid var(--corprim) 5px;
+    border-radius: 50%;
+    max-width: 250px;
+}
+.name{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+.socialmedias{
+    width: 80%;
+}
+ul{
+    list-style: none;   
+}
+.socialmedias ul li a{
+    color: black;
+    font-size: 18px;
+    text-decoration: none;
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+}
+.links{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.links a{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    text-decoration: none;
+    color: var(--corprim);
+}
+.referlinks{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}

@@ -1,0 +1,149 @@
+:root{
+    --corprim: #676EAD;
+    --corsec: #ffffff;
+}
+footer {
+    background-color: var(--corprim);
+    color: var(--corsec);
+    padding: 10px;
+    /* width: 100%; */
+    height: 20%;
+    margin-top: 10px;
+    z-index: 10;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.footer-content {
+    /* border: solid red 2px; */
+    width: 100%;
+    height: 95%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box-4 {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    height: 100%;
+    width: 25%;
+    /* border: solid red 2px; */
+}
+.box-4 h4{
+    color: var(--corsec);
+    width: 100%;    
+    height: 10%;
+    /* border: solid red 2px; */
+}
+.box-4 a{
+    width: 100%;
+    /* text-decoration: none; */
+    color: white;
+}
+.box-4 a p{
+    width: 100%;
+    height: 1%;
+    margin: 0;
+    /* border: solid red 2px; */
+}
+.nomes{
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    margin-bottom: 10px;
+}
+.box-1{
+    width: 25%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-around;
+    /* border: solid red 2px;  */
+}
+#ifpr{
+    height: 100px;
+    width: 100px;
+}
+#bpk{
+    height: 70px;
+    width: 130px;
+}
+#ifpr img{
+    /* border: solid red 2px; */
+    width: 100%;
+}
+#bpk img{
+    /* border: solid red 2px; */
+    width: 100%;
+}
+.rickroll{
+    height: 5%;
+    width: 10px;
+    font-size: 5px;
+    /* border: solid red 2px; */
+}
+.rickroll a{
+    cursor: default;
+}
+
+.box-2{
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.box-2 h3 a{
+    text-decoration: none;
+    color: white;
+}
+.box-2 h3{
+    width: 100%;
+    text-align: center;
+}
+.box-2 p{
+    /* border: solid red 2px; */
+    width: 100%;
+    text-align: center;
+}
+@media (max-width: 650px){
+    footer{
+        height: 60%;
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .box-1{
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .box-1{
+        width: 100%;
+    }
+    .footer-links{
+        width: 100%;
+        /* border: solid red 2px; */
+    }
+    .box-4{
+        width: 100%;
+        text-align: center;
+    }
+}
+.nomes a{
+    color: rgb(162, 186, 255);
+    text-decoration: none;
+}
+.footer_rights{
+    margin-top: 20px;
+    border-top: solid 1px var(--corsec);
+    background-color: var(--corprim);
+    height: 4rem;
+    width: 60%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

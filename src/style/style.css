@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat&family=Quicksand&display=swap');
+
+:root {
+    --corprim: #676EAD;
+    --corsec: #ffffff;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+:target {
+    scroll-margin-top: 6em;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    color: #000;
+    background-color: var(--corsec);
+    height: auto;
+    /* width: 100vw; */
+    text-align: justify;
+    font-family: 'Quicksand';
+}
+
+.mainInit {
+    margin-top: 7%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.mainInitTt {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    /* border: solid red 2px; */
+}
+
+.mainInitExpc {
+    display: flex;
+    justify-content: center;
+    width: 65%;
+    /* border: solid red 2px; */
+}
+
+main {
+    padding-top: 20px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 100%;
+    height: auto
+}
+
+.mainInitTt h1 {
+    color: var(--corprim);
+}
+
+body::-webkit-scrollbar {
+    width: 10px! important;
+    /* width of the entire scrollbar */
+}
+
+body::-webkit-scrollbar-track {
+    background: var(--corprim);
+    /* color of the tracking area */
+}
+
+body::-webkit-scrollbar-thumb {
+    background-color: var(--corsec);
+    /* color of the scroll thumb */
+    border-radius: 20px;
+    /* roundness of the scroll thumb */
+    border: 3px solid var(--corprim);
+    /* creates padding around scroll thumb */
+}
+
+@media (max-width: 650px) {
+    .mainInit {
+        margin-top: 10rem;
+    }
+
+    .mainInit h1 {
+        font-size: 28px;
+        width: 80%;
+        text-align: center;
+    }
+
+    .mainInitExpc {
+        font-size: 15px;
+        width: 90%;
+    }
+}
+
+.iframe{
+    width: 65%;
+    height: auto;
+}
+.iframeTitle{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.iframeVideo{
+    width: 100%;
+}

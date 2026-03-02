@@ -1,0 +1,59 @@
+:root {
+    --corprim: #676EAD;
+    --corsec: #ffffff;
+}
+
+.conteudo{
+    margin-top: 2rem;
+    /* border: solid red 2px; */
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.titleh1{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-top: 2rem;
+    /* border: solid red 2px; */
+    color: var(--corprim);
+    width: 100%;
+}
+.expc{
+    /* border: solid red 2px; */
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.cntd{
+    width: 65%;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.imgsist{
+    /* border: solid red 2px; */
+    height: 300px;
+    width: 300px;
+}
+.imgsist img{
+    width: 100%;
+}
+.initsist{ 
+    /* border: solid red 2px; */
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.imgdireitosautorais{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    font-size: 13px;
+    flex-wrap: wrap;
+}
+.imgdireitosautorais img{
+    max-width: 700px;
+}
